@@ -1,0 +1,6 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.inngest = void 0;
+// src/inngest/client.ts
+const inngest_1 = require("inngest");
+exports.inngest = new inngest_1.Inngest({ id: "ai-healthbot" });
